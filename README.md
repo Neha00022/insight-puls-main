@@ -45,7 +45,7 @@ Insight-Pulse/
 
 ⚙️ Installation & Setup
 1️⃣ Clone the repository
-git clone https://github.com/your-username/insight-pulse.git
+git clone (https://github.com/Neha00022/insight-puls-main.git)
 cd insight-pulse
 2️⃣ Install dependencies
 Backend:
@@ -98,7 +98,7 @@ No authentication required (basic version)
 
 NEHA RAJPUT
 
-💻 MERN Stack Developer
+ WEB AND APPLICATION Developer,💻 MERN Stack Developer
 🚀 Passionate about analytics & real-world applications
 ⭐ Contribution
 
